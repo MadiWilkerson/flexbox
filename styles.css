@@ -1,0 +1,69 @@
+{
+box-sizing: border-box;
+}
+
+body {
+margin:0%;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    background: rgb(196, 230, 195);
+    width: 100vw;
+    height: 100vh;
+}
+
+.top {
+    background: rgb(196, 230, 195);
+    height:20%;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.bottom {
+    display: flex;
+    flex-direction: row;
+    background: rgb(74, 128, 84);
+    height: 80%;
+    padding: 10%;
+    gap: 10px;
+}
+
+.topitem {
+    background: rgb(159, 194, 160);
+    height: 100%;
+    width: 100%;
+}
+
+.left {
+    display: flex;
+    background: rgb(110, 152, 93);
+    height: 100%;
+    width: 50%;
+    justify-content: center;
+    align-items: center;
+}
+
+.leftitem {
+    background: rgb(159, 194, 160);
+    height: 30%;
+    width: 30%;
+}
+
+.right {
+    display: flex;
+    flex-direction: column;
+    background: rgb(196, 230, 195);
+    height: 100%;
+    width: 50%;
+    gap:10px;
+}
+
+.rightitem {
+    background: rgb(159, 194, 160);
+    height: 25%;
+    width: 100%;
+}
